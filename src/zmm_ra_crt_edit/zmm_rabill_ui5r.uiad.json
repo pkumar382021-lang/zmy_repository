@@ -1,0 +1,36 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "RA Bill Create"
+  },
+  "ui5AppDetails": {
+    "appId": "rabillcreate"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_F41EEFD31EE5BD376D9654F9979336C1D9DD0269_TM",
+    "semanticObject": "ZMM_RABILL_CREATE",
+    "action": "Display",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_F41EEFD31EE5BD376D9654F9979336C1D9DD0269_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "RA Bill Create",
+        "subtitle": "Create New RA Bill",
+        "icon": "sap-icon://add-document"
+      }
+    }
+  ]
+}

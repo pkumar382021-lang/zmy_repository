@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZR_FIT_TAX_GL'
+@MappingRole: true
+define role ZR_FIT_TAX_GL {
+  grant select on ZR_FIT_TAX_GL
+  where TRUE;
+}

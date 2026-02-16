@@ -1,0 +1,34 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "MM Payment Abstract Tax Codes"
+  },
+  "ui5AppDetails": {
+    "appId": "zmmpataxcodes"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_D2DC6F172E31759F1D9FA787677DCFFE38ED7B09_TM",
+    "semanticObject": "zso_pa_taxcodes",
+    "action": "display",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_D2DC6F172E31759F1D9FA787677DCFFE38ED7B09_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "MM Payment Abstract Tax Codes"
+      }
+    }
+  ]
+}

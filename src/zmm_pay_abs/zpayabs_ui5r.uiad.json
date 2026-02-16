@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "Certificate Of Payment (COP) Screen",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Certificate Of Payment (COP) Screen"
+  },
+  "ui5AppDetails": {
+    "appId": "paymentabstract"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_9C0226A41B7BBD3869B132177D3DF1105C08BBC0_TM",
+    "semanticObject": "ZPAYABS",
+    "action": "Display",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_9C0226A41B7BBD3869B132177D3DF1105C08BBC0_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Certificate Of Payment (COP) Screen",
+        "subtitle": "."
+      }
+    }
+  ]
+}

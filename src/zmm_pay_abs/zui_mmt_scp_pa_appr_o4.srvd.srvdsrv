@@ -1,0 +1,11 @@
+@EndUserText: {
+  label: 'Service Definition for ZC_MMT_SCP_PA_APPR'
+}
+@ObjectModel: {
+  leadingEntity: {
+    name: 'ZC_MMT_SCP_PA_APPR'
+  }
+}
+define service ZUI_MMT_SCP_PA_APPR_O4 provider contracts odata_v4_ui {
+  expose ZC_MMT_SCP_PA_APPR;
+}

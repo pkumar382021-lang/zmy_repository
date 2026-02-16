@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZC_MMT_SCP_TAXMAIN'
+@MappingRole: true
+define role ZC_MMT_SCP_TAXMAIN {
+  grant select on ZC_MMT_SCP_TAXMAIN
+  where INHERITING CONDITIONS FROM ENTITY ZR_MMT_SCP_TAXMAIN REPLACING { ROOT WITH _BaseEntity };
+}

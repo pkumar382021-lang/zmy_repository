@@ -1,0 +1,59 @@
+managed implementation in class ZBP_R_MMT_SCP_PA_APPR unique;
+strict ( 2 );
+with draft;
+extensible;
+define behavior for ZR_MMT_SCP_PA_APPR alias ZrMmtScpPaAppr
+persistent table zmmt_scp_pa_appr
+extensible
+draft table zmmt_scp_pa_ap_d
+etag master LocalLastChangedAt
+lock master total etag LastChangedAt
+authorization master ( global )
+{
+  field ( mandatory : create )
+  Werks,
+  AppLevel,
+  BillType,
+  PurchaseGrp;
+
+  field ( readonly )
+  LocalCreatedBy,
+  LocalCreatedAt,
+  LocalLastChangedBy,
+  LocalLastChangedAt,
+  LastChangedAt;
+
+  field ( readonly : update )
+  Werks,
+  AppLevel,
+  BillType,
+  PurchaseGrp;
+
+
+  create;
+  update;
+  delete;
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+
+  mapping for zmmt_scp_pa_appr corresponding extensible
+    {
+      Werks              = werks;
+      AppLevel           = app_level;
+      BillType          = billtype;
+      PurchaseGrp       = purchasegrp;
+      Amount             = amount;
+      Username           = username;
+      EmailID            = email_id;
+      LocalCreatedBy     = local_created_by;
+      LocalCreatedAt     = local_created_at;
+      LocalLastChangedBy = local_last_changed_by;
+      LocalLastChangedAt = local_last_changed_at;
+      LastChangedAt      = last_changed_at;
+    }
+
+}

@@ -1,0 +1,34 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "CLM Condition Uploader"
+  },
+  "ui5AppDetails": {
+    "appId": "zclmconditionupld"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_CAE3802DB110EF07EA9C565EDF9FFADF1807D127_TM",
+    "semanticObject": "zso_clm_cond_upld",
+    "action": "display",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_CAE3802DB110EF07EA9C565EDF9FFADF1807D127_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "CLM Condition Uploader"
+      }
+    }
+  ]
+}

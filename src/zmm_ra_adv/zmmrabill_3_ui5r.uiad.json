@@ -1,0 +1,34 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "A Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "RA BILL ADVANCE"
+  },
+  "ui5AppDetails": {
+    "appId": "com.ra.rabill"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_D98772CA208337488C2BAAB18E920D1FCEFE3371_TM",
+    "semanticObject": "ZSO_RABILL",
+    "action": "Display",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_D98772CA208337488C2BAAB18E920D1FCEFE3371_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "RA BILL ADVANCE"
+      }
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "RA Bill - Edit"
+  },
+  "ui5AppDetails": {
+    "appId": "rabedit"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_A39556846433B0A39559DA6F69340F0249D57870_TM",
+    "semanticObject": "ZSORABEDIT",
+    "action": "Display",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_A39556846433B0A39559DA6F69340F0249D57870_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "RA Bill - Edit"
+      }
+    }
+  ]
+}

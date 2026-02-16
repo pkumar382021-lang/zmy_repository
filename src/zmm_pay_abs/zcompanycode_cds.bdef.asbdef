@@ -1,0 +1,37 @@
+unmanaged implementation in class zbp_companycode_cds unique;
+strict ( 1 );
+
+define behavior for ZCOMPANYCODE_CDS //alias <alias_name>
+//late numbering
+lock master
+authorization master ( instance )
+//etag master <field_name>
+{
+
+field (mandatory : create)
+Companycode,
+Businessplace;
+
+  field ( readonly : update)
+  Companycode, Companyname,Address,Businessplace,Sectioncode,Gstin,Pan,Tan,Cin,Emailid,Website;
+
+
+  create;
+  update;
+  delete;
+  mapping for ztbl_companycode
+  {
+    Companycode = companycode;
+    Companyname = companyname;
+    Address= address;
+    Businessplace = businessplace;
+    Sectioncode = sectioncode;
+    Gstin = gstin;
+    Pan = pan;
+    Tan = tan;
+    Cin = cin;
+    Emailid = emailid;
+    Website = website;
+
+  }
+}

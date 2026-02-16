@@ -1,0 +1,4 @@
+@EndUserText.label: 'Service Defination For RA bill Report'
+define service ZMM_RABILL_REPORT_SD {
+  expose ZMM_RABILL_REPORT2 as Report;
+}

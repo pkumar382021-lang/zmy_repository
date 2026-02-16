@@ -1,0 +1,34 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "MM RA Bill Report"
+  },
+  "ui5AppDetails": {
+    "appId": "zmmrabillrep"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_D98E2DF30E4D2F08019448B966187CEBD04A215B_TM",
+    "semanticObject": "zrabill_report",
+    "action": "display",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_D98E2DF30E4D2F08019448B966187CEBD04A215B_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "MM RA Bill Report"
+      }
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+@EndUserText.label: 'Service definition Payment Abstract'
+define service ZMM_RABILL_PAY_ASBSTRACT {
+  expose ZMM_RABILL_PAY_ABSTRACT_HEAD1  as RABillHeaderDetails;
+  expose ZMM_RABILL_PAY_ABSTRACT_APPROV as ApprovalDetails;
+  expose ZMM_RABILL_PAY_ABSTRACT_GL     as GLAccount_F4;
+  expose ZMM_RABILL_PAY_ABSTRACT_HB     as HouseBank_F4;
+  expose ZMM_RABILL_PAY_ABSTRACT_FINAL  as ItemDetails;
+  expose ZMM_RABILL_PAYABST_DISPLAY     as DisplayHeader;
+  expose ZMM_RABILL_PAYABST_DISPLAYITEM as DisplayItem;
+  expose ZMM_RABILL_PAYABST_FRTSCR      as onescr;
+  expose ZMM_SCP_RABILL_I               as FirstScr;
+  expose ZMM_RABILL_PAY_ABSTRACT_BP     as BusinessPlace;
+  expose ZMM_RABILL_PAY_ABS_VALD        as RaBillValidation;
+  expose ZMM_RABILL_PAY_ABS_APPROVER    as ApproverDisplay;
+  expose ZMM_RABILL_PAY_APPROVAL_DSP    as LevelDisplay;
+  expose ZMM_RABILL_PAY_APPR_DSP_Val    as ApproverScreen;
+  expose ZMM_RABILL_PAY_APPR_DSP_REJ    as RejectRabill;
+  expose ZMM_RABILL_PAY_ADVANCE_CV1     as AdvanceRabill;
+  expose ZMM_PAYABS_PRCTR               as ProfitCenterF4;
+  expose ZMM_RABILL_FIRST_SCR           as ses_valid;
+  expose ZTAX_PER                       as tax_percent;
+  expose ZMM_PAY_ABS_ERROR              as erro_log;
+  expose ZMM_TAX_CODE_PER               as tax_code_per;
+  expose ZMM_PAY_ABS_VAL;
+  expose ZC_ATTACH_TAB                  as zattach;
+  expose ZC_ATTACH_TAB_VIEW             as zattach_read;
+  expose ZMM_RABILL_VALIDATE_ONDELETE;
+}

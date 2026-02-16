@@ -1,0 +1,34 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Company Code Table"
+  },
+  "ui5AppDetails": {
+    "appId": "compcodetable"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_8541D10B34CBD471DD8D3C78994341AC6752A3F7_TM",
+    "semanticObject": "ZSOCOMPCTABLE",
+    "action": "Display",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_8541D10B34CBD471DD8D3C78994341AC6752A3F7_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Company Code Table"
+      }
+    }
+  ]
+}

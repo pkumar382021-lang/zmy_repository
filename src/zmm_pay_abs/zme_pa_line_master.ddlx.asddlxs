@@ -1,0 +1,7 @@
+@Metadata.layer: #CORE
+annotate entity ZC_PA_LINE_MASTER with
+{
+  @EndUserText.label: 'Serial No'
+  SrNoN;
+
+}

@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZR_MMT_SCP_BUSCODE'
+@MappingRole: true
+define role ZR_MMT_SCP_BUSCODE {
+  grant select on ZR_MMT_SCP_BUSCODE
+  where TRUE;
+}

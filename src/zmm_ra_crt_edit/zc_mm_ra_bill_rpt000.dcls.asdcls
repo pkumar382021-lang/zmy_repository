@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZC_MM_RA_BILL_RPT000'
+@MappingRole: true
+define role ZC_MM_RA_BILL_RPT000 {
+  grant select on ZC_MM_RA_BILL_RPT000
+  where INHERITING CONDITIONS FROM ENTITY ZMM_RA_BILL_RPT REPLACING { ROOT WITH _BaseEntity };
+}

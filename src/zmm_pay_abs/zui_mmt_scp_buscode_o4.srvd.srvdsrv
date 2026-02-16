@@ -1,0 +1,11 @@
+@EndUserText: {
+  label: 'Service Definition for ZC_MMT_SCP_BUSCODE'
+}
+@ObjectModel: {
+  leadingEntity: {
+    name: 'ZC_MMT_SCP_BUSCODE'
+  }
+}
+define service ZUI_MMT_SCP_BUSCODE_O4 provider contracts odata_v4_ui {
+  expose ZC_MMT_SCP_BUSCODE;
+}

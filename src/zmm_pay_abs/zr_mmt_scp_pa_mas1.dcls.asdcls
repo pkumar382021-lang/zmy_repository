@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZR_MMT_SCP_PA_MAS1'
+@MappingRole: true
+define role ZR_MMT_SCP_PA_MAS1 {
+  grant select on ZR_MMT_SCP_PA_MAS1
+  where TRUE;
+}

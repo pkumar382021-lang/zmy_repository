@@ -1,0 +1,34 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "MM Payment Abstract Business Place"
+  },
+  "ui5AppDetails": {
+    "appId": "zmmpabusplace"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_FEEA7353B1F90AD22BE0D6EE3893CF49EDE70A2B_TM",
+    "semanticObject": "zso_pa_bplace",
+    "action": "display",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_FEEA7353B1F90AD22BE0D6EE3893CF49EDE70A2B_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "MM Payment Abstract Business Place"
+      }
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "MM Payment Abstract Approver"
+  },
+  "ui5AppDetails": {
+    "appId": "zmmpaapprover"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_F98A7B5B7A15D0F0864070C00EEAD3049EF7147E_TM",
+    "semanticObject": "zso_pa_appr",
+    "action": "display",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_F98A7B5B7A15D0F0864070C00EEAD3049EF7147E_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "MM Payment Abstract Approver"
+      }
+    }
+  ]
+}

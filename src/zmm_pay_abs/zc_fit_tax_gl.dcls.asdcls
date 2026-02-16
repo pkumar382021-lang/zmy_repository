@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZC_FIT_TAX_GL'
+@MappingRole: true
+define role ZC_FIT_TAX_GL {
+  grant select on ZC_FIT_TAX_GL
+  where INHERITING CONDITIONS FROM ENTITY ZR_FIT_TAX_GL REPLACING { ROOT WITH _BaseEntity };
+}

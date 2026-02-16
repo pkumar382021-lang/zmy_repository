@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZC_MMT_SCP_PA_MAS1'
+@MappingRole: true
+define role ZC_MMT_SCP_PA_MAS1 {
+  grant select on ZC_MMT_SCP_PA_MAS1
+  where INHERITING CONDITIONS FROM ENTITY ZR_MMT_SCP_PA_MAS1 REPLACING { ROOT WITH _BaseEntity };
+}

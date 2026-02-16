@@ -1,0 +1,6 @@
+@EndUserText.label: 'ZR_MMT_SCP_TAXMAIN'
+@MappingRole: true
+define role ZR_MMT_SCP_TAXMAIN {
+  grant select on ZR_MMT_SCP_TAXMAIN
+  where TRUE;
+}

@@ -1,0 +1,34 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "RA BILL EDIT"
+  },
+  "ui5AppDetails": {
+    "appId": "zmm.rabilledit"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_245A5C712A104D5B422CD16D94A38CB03CC77765_TM",
+    "semanticObject": "ZMM_RABILL_ED",
+    "action": "Display",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_245A5C712A104D5B422CD16D94A38CB03CC77765_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "RA BILL EDIT"
+      }
+    }
+  ]
+}

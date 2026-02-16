@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "Payment Approval",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Payment"
+  },
+  "ui5AppDetails": {
+    "appId": "com.swastik.approve"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_D71C41B98883935AF5CD583B990F3D080C51CBC6_TM",
+    "semanticObject": "ZSOAPPROVE",
+    "action": "Display",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_D71C41B98883935AF5CD583B990F3D080C51CBC6_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Payment",
+        "subtitle": "Approval"
+      }
+    }
+  ]
+}

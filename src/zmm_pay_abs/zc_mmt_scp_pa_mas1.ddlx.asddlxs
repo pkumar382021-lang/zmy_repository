@@ -1,0 +1,263 @@
+@Metadata.layer: #CORE
+@UI.headerInfo.title.type: #STANDARD
+@UI.headerInfo.title.value: 'SrNoN'
+@UI.headerInfo.description.type: #STANDARD
+@UI.headerInfo.description.value: 'SrNoN'
+annotate view ZC_MMT_SCP_PA_MAS1 with
+{
+    @EndUserText.label: 'Sr No'
+  @UI.facet: [ {
+    label: 'General Information', 
+    id: 'GeneralInfo', 
+    purpose: #STANDARD, 
+    position: 10 , 
+    type: #IDENTIFICATION_REFERENCE
+  } ]
+  @UI.identification: [ {
+    position: 10 , 
+    label: 'Sr No'
+  } ]
+  @UI.lineItem: [ {
+    position: 10 , 
+    label: 'Sr No'
+  } ]
+  @UI.selectionField: [ {
+    position: 10 
+  } ]
+  SrNoN;
+  
+  @EndUserText.label: 'SrId'
+  @UI.identification: [ {
+    position: 20 , 
+    label: 'SrId'
+  } ]
+  @UI.lineItem: [ {
+    position: 20 , 
+    label: 'SrId'
+  } ]
+  @UI.selectionField: [ {
+    position: 20 
+  } ]
+  SrNoC;
+  
+   @EndUserText.label: 'Item Code'
+  @UI.identification: [ {
+    position: 30 , 
+    label: 'Item Code'
+  } ]
+  @UI.lineItem: [ {
+    position: 30 , 
+    label: 'Item Code'
+  } ]
+  @UI.selectionField: [ {
+    position: 30 
+  } ]
+  ItmCode;
+  
+  @EndUserText.label: 'Description'
+  @UI.identification: [ {
+    position: 40 , 
+    label: 'Description'
+  } ]
+  @UI.lineItem: [ {
+    position: 40 , 
+    label: 'Description'
+  } ]
+  @UI.selectionField: [ {
+    position: 40 
+  } ]
+  Description;
+  
+  @EndUserText.label: 'GL Code'
+  @UI.identification: [ {
+    position: 50 , 
+    label: 'Gl Account'
+  } ]
+  @UI.lineItem: [ {
+    position: 50 , 
+    label: 'Gl Account'
+  } ]
+  @UI.selectionField: [ {
+    position: 50 
+  } ]
+  GlCode;
+  
+    @EndUserText.label: 'Special GL Indicator'
+  @UI.identification: [ {
+    position: 60 , 
+    label: 'Special GL Indicator'
+  } ]
+  @UI.lineItem: [ {
+    position: 60 , 
+    label: 'Special GL Indicator'
+  } ]
+  @UI.selectionField: [ {
+    position: 60 
+  } ]
+  special_gl_ind;
+  
+  @EndUserText.label: 'Debit/Credit Indicator'
+  @UI.identification: [ {
+    position: 70 , 
+    label: 'Debit/Credit Indicator'
+  } ]
+  @UI.lineItem: [ {
+    position: 70 , 
+    label: 'Debit/Credit Indicator'
+  } ]
+  @UI.selectionField: [ {
+    position: 70 
+  } ]
+  Shkzg;
+  
+  @EndUserText.label: 'Section'
+  @UI.identification: [ {
+    position: 80 , 
+    label: 'Section'
+  } ]
+  @UI.lineItem: [ {
+    position: 80 , 
+    label: 'Section'
+  } ]
+  @UI.selectionField: [ {
+    position: 80 
+  } ]
+  Umskz;
+  
+  @EndUserText.label: 'Deduction'
+  @UI.identification: [ {
+    position: 90 , 
+    label: 'Deduction'
+  } ]
+  @UI.lineItem: [ {
+    position: 90 , 
+    label: 'Deduction'
+  } ]
+  @UI.selectionField: [ {
+    position: 90 
+  } ]
+  Deduction;
+  
+  @EndUserText.label: 'Manual'
+  @UI.identification: [ {
+    position: 100 , 
+    label: 'Manual Entry'
+  } ]
+  @UI.lineItem: [ {
+    position: 100 , 
+    label: 'Manual Entry'
+  } ]
+  @UI.selectionField: [ {
+    position: 100 
+  } ]
+  Manual;
+  
+  @EndUserText.label: 'Addition'
+  @UI.identification: [ {
+    position: 110 , 
+    label: 'Addition'
+  } ]
+  @UI.lineItem: [ {
+    position: 110 , 
+    label: 'Addition'
+  } ]
+  @UI.selectionField: [ {
+    position: 110 
+  } ]
+  Addition;
+  
+  @EndUserText.label: 'Currency'
+  @UI.identification: [ {
+    position: 120 
+
+  } ]
+  @UI.lineItem: [ {
+    position: 120 
+
+  } ]
+  @UI.selectionField: [ {
+    position: 120 
+  } ]
+  CukyField;
+  
+  @UI.identification: [ {
+    position: 130 ,
+    label: 'Created By'
+  } ]
+  @UI.lineItem: [ {
+    position: 130 ,
+    label: 'Created By'
+  } ]
+  @UI.selectionField: [ {
+    position: 130 
+  } ]
+  LocalCreatedBy;
+  
+  @UI.identification: [ {
+    position: 140 ,
+     label: 'Created On'
+  } ]
+  @UI.lineItem: [ {
+    position: 140 ,
+     label: 'Created On'
+  } ]
+  @UI.selectionField: [ {
+    position: 140 
+    
+  } ]
+  LocalCreatedAt;
+  
+  @UI.identification: [ {
+    position: 150 ,
+     label: 'Changed By'
+  } ]
+  @UI.lineItem: [ {
+    position: 150 ,
+     label: 'Changed By'
+  } ]
+  @UI.selectionField: [ {
+    position: 150 
+    
+  } ]
+  LocalLastChangedBy;
+  
+  @UI.identification: [ {
+    position: 160 ,
+       label: 'Changed On'
+  } ]
+  @UI.lineItem: [ {
+    position: 160 ,
+       label: 'Changed On'
+  } ]
+  @UI.selectionField: [ {
+    position: 160 
+  } ]
+  LocalLastChangedAt;
+  
+  @UI.identification: [ {
+    position: 170 ,
+    label: 'Changed On'
+  } ]
+  @UI.lineItem: [ {
+    position: 170 ,
+    label: 'Changed On'
+  } ]
+  @UI.selectionField: [ {
+    position: 170 
+  } ]
+  LastChangedAt;
+  
+  @EndUserText.label: '_BaseEntity'
+  @UI.identification: [ {
+    position: 180 , 
+    label: '_BaseEntity'
+  } ]
+  @UI.lineItem: [ {
+    position: 180 , 
+    label: '_BaseEntity'
+  } ]
+  @UI.selectionField: [ {
+    position: 180 
+  } ]
+  _BaseEntity;
+}

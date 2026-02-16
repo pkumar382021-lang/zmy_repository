@@ -1,0 +1,4 @@
+@EndUserText.label: 'SD for Company Code'
+define service ZCOMPANYCODE_SD {
+  expose ZCOMPANYCODE_CDS;
+}
